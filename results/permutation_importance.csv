@@ -1,0 +1,16 @@
+feature,annual_claim_k,hospitalised
+smoker,0.5702,0.0424
+bmi,0.4437,0.0117
+age,0.3016,0.0407
+chronic_conditions,0.1419,0.0534
+policy_type,0.0558,0.0002
+exercise_days_wk,0.0168,0.043
+deductible_inr,0.0113,0.0
+prior_claims,0.0056,0.0084
+city_tier,0.0046,0.0015
+occupation,0.001,0.0008
+sex,0.0009,0.0012
+income_lakh,0.0007,-0.0016
+region,-0.0007,0.0015
+children,-0.001,0.0004
+alcohol,-0.0032,0.0024

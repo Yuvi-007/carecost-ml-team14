@@ -1,0 +1,14 @@
+{
+  "claim_model": "Lasso (log)",
+  "hospitalised_model": "Logistic regression",
+  "threshold": 0.11,
+  "cv_r2": 0.6902705517737082,
+  "cv_auc": 0.746465895040127,
+  "cv_leaderboard_score": 59.16011709269811,
+  "oof_accuracy": 0.6735,
+  "oof_precision": 0.2267019167217449,
+  "oof_recall": 0.7160751565762005,
+  "oof_f1": 0.34437751004016065,
+  "oof_roc_auc": 0.7451064564002801,
+  "flagged_share": 0.37825
+}

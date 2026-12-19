@@ -1,0 +1,3 @@
+Model,claim_target,claim_oob_r2,hospitalised_oob_auc
+Bagging,log,0.7184311852406724,0.7288710326765918
+Random forest,raw,0.6036487958134396,0.728001214306763

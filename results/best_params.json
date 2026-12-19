@@ -1,0 +1,125 @@
+{
+  "claim": {
+    "Linear (log)": {},
+    "Polynomial (deg 2) (log)": {},
+    "Ridge (log)": {
+      "prep__columns__num__poly__degree": 1,
+      "model__regressor__alpha": 0.1
+    },
+    "Lasso (log)": {
+      "prep__columns__num__poly__degree": 1,
+      "model__regressor__alpha": 0.0003
+    },
+    "Elastic Net (log)": {
+      "prep__columns__num__poly__degree": 1,
+      "model__regressor__l1_ratio": 0.5,
+      "model__regressor__alpha": 0.0005
+    },
+    "Linear (raw)": {},
+    "Polynomial (deg 2) (raw)": {},
+    "Ridge (raw)": {
+      "prep__columns__num__poly__degree": 2,
+      "model__regressor__alpha": 50
+    },
+    "Lasso (raw)": {
+      "prep__columns__num__poly__degree": 2,
+      "model__regressor__alpha": 0.6
+    },
+    "Elastic Net (raw)": {
+      "prep__columns__num__poly__degree": 2,
+      "model__regressor__l1_ratio": 0.8,
+      "model__regressor__alpha": 0.12
+    },
+    "Decision tree": {
+      "model__regressor__min_samples_leaf": 10,
+      "model__regressor__max_depth": 6,
+      "model__log": true
+    },
+    "Bagging": {
+      "model__regressor__max_features": 1.0,
+      "model__regressor__estimator__min_samples_leaf": 3,
+      "model__log": true
+    },
+    "Random forest": {
+      "model__regressor__min_samples_leaf": 3,
+      "model__regressor__max_features": 0.5,
+      "model__log": false
+    },
+    "AdaBoost": {
+      "model__regressor__n_estimators": 300,
+      "model__regressor__learning_rate": 0.3,
+      "model__regressor__estimator__max_depth": 7,
+      "model__log": true
+    },
+    "XGBoost": {
+      "model__regressor__subsample": 0.8,
+      "model__regressor__reg_lambda": 20,
+      "model__regressor__min_child_weight": 5,
+      "model__regressor__max_depth": 2,
+      "model__regressor__learning_rate": 0.05,
+      "model__regressor__colsample_bytree": 0.8,
+      "model__log": true
+    },
+    "ANN (MLP)": {
+      "model__regressor__alpha": 1.9924621034349888,
+      "model__regressor__hidden": [
+        32,
+        16
+      ],
+      "model__regressor__learning_rate": 0.001
+    },
+    "Blend": {
+      "equal_weights_of": [
+        "Elastic Net (log)",
+        "XGBoost",
+        "ANN (MLP)"
+      ]
+    }
+  },
+  "hospitalised": {
+    "Logistic regression": {
+      "prep__columns__num__poly__degree": 1,
+      "model__C": 0.01
+    },
+    "Decision tree": {
+      "model__min_samples_leaf": 100,
+      "model__max_depth": 4
+    },
+    "Bagging": {
+      "model__max_samples": 0.5,
+      "model__max_features": 0.5,
+      "model__estimator__min_samples_leaf": 50
+    },
+    "Random forest": {
+      "model__min_samples_leaf": 40,
+      "model__max_features": 0.3
+    },
+    "AdaBoost": {
+      "model__n_estimators": 300,
+      "model__learning_rate": 0.3,
+      "model__estimator__max_depth": 1
+    },
+    "XGBoost": {
+      "model__subsample": 0.8,
+      "model__reg_lambda": 5,
+      "model__min_child_weight": 1,
+      "model__max_depth": 1,
+      "model__learning_rate": 0.05,
+      "model__colsample_bytree": 0.5
+    },
+    "ANN (MLP)": {
+      "model__alpha": 1.5702970884055387,
+      "model__hidden": [
+        8
+      ],
+      "model__learning_rate": 0.0005
+    },
+    "Blend": {
+      "equal_weights_of": [
+        "Logistic regression",
+        "XGBoost",
+        "ANN (MLP)"
+      ]
+    }
+  }
+}
