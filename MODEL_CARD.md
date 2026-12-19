@@ -58,7 +58,7 @@ Sex, age and region are inputs. Before real use, CareCost should check which of 
 
 ## Limits
 
-- Rare, very large claims are mostly missed. Keep a reserve for them.
+- Rare, very large claims are often underestimated: of the 12 above Rs 7.2 lakh, 9 were predicted too low out of fold, and the median prediction was 70% of the actual claim. Keep a reserve for them.
 - R² moves a lot between folds because a few large claims dominate it.
 - The data covers ages 18 to 65. Predictions outside that range are guesses.
 - The effects are correlations. The non-smoker comparison in the app does not show what happens when someone quits.
