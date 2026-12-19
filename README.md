@@ -84,7 +84,7 @@ Logistic regression on `hospitalised` reaches ROC-AUC 0.746, the best of any mod
 
 We tuned depth and leaf size for the decision tree, and leaf size and feature share for the other two, for both targets. The best claim tree has depth 6 and the best hospitalisation tree has depth 4. A single tree is the weakest model for both targets. Averaging many trees helps, but they still approximate a smooth age effect with steps.
 
-Out-of-bag scores, from the rows each tree did not see:
+Out-of-bag scores, from the rows each tree did not see. Bagging was tuned to the log target and the forest to the raw one, so their claim R² values are on different scales and cannot be compared:
 
 <!-- oob:start -->
 | Model | Claim OOB R² (target used) | Hospitalised OOB ROC-AUC |
@@ -149,7 +149,7 @@ Five-fold mean ± standard deviation. RMSE and MAE are in Rs thousand.
 | Decision tree | 61.7 ± 10.1 | 28.4 ± 2.1 | 0.519 ± 0.068 |
 <!-- claim-table:end -->
 
-**Hospitalised.** Accuracy, precision, recall and F1 are measured with the riskiest 30% of members flagged, so each model gets the same number of calls.
+**Hospitalised.** Accuracy, precision, recall and F1 are measured with the riskiest 30% of members flagged, so each model gets the same number of calls. The decision tree gives many members the same score, so its cut-off flags more than 30%.
 
 <!-- hosp-table:start -->
 | Model | Accuracy | Precision | Recall | F1 | ROC-AUC |

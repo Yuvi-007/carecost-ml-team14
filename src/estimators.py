@@ -98,7 +98,7 @@ class _MLPEarlyStop(BaseEstimator):
     """
 
     def __init__(self, hidden=(32, 16), alpha=1e-2, learning_rate=1e-3,
-                 max_epochs=300, patience=25, random_state=42):
+                 max_epochs=2000, patience=25, random_state=42):
         self.hidden = hidden
         self.alpha = alpha
         self.learning_rate = learning_rate
