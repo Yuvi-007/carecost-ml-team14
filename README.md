@@ -37,7 +37,7 @@ pytest                            # leakage, fold and submission checks
 | 5. AdaBoost and XGBoost | [05_boosting.ipynb](notebooks/05_boosting.ipynb) |
 | 6. Neural network | [06_ann.ipynb](notebooks/06_ann.ipynb) |
 | 7. Evaluation and selection | [07_evaluation.ipynb](notebooks/07_evaluation.ipynb) |
-| Final | [MODEL_CARD.md](MODEL_CARD.md), [app/app.py](app/app.py) |
+| Final | [MODEL_CARD.md](MODEL_CARD.md), [app/app.py](app/app.py), [slides](pitch/CareCost_pitch.pdf) |
 
 ## Step 1: EDA and data quality
 
@@ -108,7 +108,7 @@ Early stopping chose the number of trees, and the network's epochs in step 6:
 | Stopped at | Claim | Hospitalised |
 |---|---|---|
 | XGBoost trees | 422 | 322 |
-| ANN epochs | 50 | 300 |
+| ANN epochs | 50 | 450 |
 <!-- stops:end -->
 
 ![XGBoost early stopping](results/figures/xgboost_early_stopping.png)

@@ -1,3 +1,3 @@
 stopped_at,claim,hospitalised
 XGBoost trees,422,322
-ANN epochs,50,300
+ANN epochs,50,450
